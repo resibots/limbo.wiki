@@ -22,10 +22,10 @@ Explanations:
 - exps is the list of the experiments; these are binary names that will be found in bin_dir; this is an array: you can have as many binary names as you want (separate with a comma)
 - res_dir is where to store the results. Limbo will create a directory for each experiments. For instance, here is the directory structure for this json:
 
-     data/
-       data/hexa_duty_text
-          exp_0
-          exp_1
+    data/
+     +-- hexa_duty_text/
+     +--+--- exp_0/
+        +--- exp_1/
 
 - email could be your e-mail (to receive an e-mail when the job is finished). It is currently not supported for OAR
 - wall_time is the number of hours for your job (be careful that your job will be killed at the end of this time; however, if you put a number to high, your job will be redirected to low-priority queues)
