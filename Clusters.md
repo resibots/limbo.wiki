@@ -7,6 +7,7 @@ Depending on the scheduler, we have to commands:
 - ./waf --oar=your_json_file.json
 
 The json file should look like this (for both OAR or Torque):
+
     {
      "exps" : ["hexa_duty_text"],
      "bin_dir" : "/nfs/hal01/jmouret/git/sferes2/build/default/exp/hexa_duty_cycle",
@@ -15,7 +16,6 @@ The json file should look like this (for both OAR or Torque):
      "wall_time" : "270:00:00",
      "nb_runs" : 2,
      "nb_cores" : 24,
-    
     }
 
 Explanations:
