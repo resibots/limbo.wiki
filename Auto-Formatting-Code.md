@@ -1,6 +1,10 @@
 ### Installing
 
-Install `clang-format-3.6` package using `sudo apt-get install clang-format-3.6`.
+Install `clang-format` package using your favorite package manager.
+
+For e.g. in Ubuntu run: `sudo apt-get install clang-format-3.6`.
+
+**Note that the script will either use** `clang-format` **executable (if found) or fallback to** `clang-format-3.6`
 
 ### Usage
 
